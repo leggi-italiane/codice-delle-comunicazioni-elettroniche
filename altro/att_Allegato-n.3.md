@@ -1,32 +1,34 @@
 ## Allegato n. 3 (articolo 46)
 
-Elenco minimo di voci da includere nell'offerta di riferimento relativa all'accesso disaggregato alla rete locale a coppia elicoidale metallica che deve essere pubblicata dagli operatori notificati, ai sensi dell'articolo 46 del Codice.
+Elenco minimo di voci da includere nell'offerta di riferimento relativa all'accesso all'ingrosso all'infrastruttura di rete, compreso l'accesso condiviso o pienamente disaggregato alla rete locale in postazione fissa che deve essere pubblicato dagli operatori notificati che detengano un significativo potere di mercato, ai sensi dell'articolo 46 del Codice.
 
 Ai fini del presente allegato si applicano le seguenti definizioni:
 
-a) "sottorete locale", una rete locale parziale che collega il punto terminale della rete nella sede dell'abbonato ad un punto di concentrazione o a un determinato punto di accesso intermedio della rete telefonica pubblica fissa;
+a) 'sottorete locale', una rete locale parziale che collega il punto terminale della rete ad un punto di concentrazione o a un determinato punto di accesso intermedio della rete di comunicazione elettronica pubblica fissa;
 
 b) "accesso disaggregato alla rete locale", sia l'accesso completamente disaggregato alla rete locale, sia l'accesso condiviso alla rete locale; esso non implica cambiamenti della proprieta' della rete locale;
 
-c) "accesso completamente disaggregato alla rete locale", la fornitura a un beneficiario dell'accesso alla rete locale o alla sottorete locale dell'operatore notificato che autorizzi l'uso di tutto lo spettro delle frequenze disponibile sulla coppia elicoidale metallica;
+c) 'accesso completamente disaggregato alla rete locale', la fornitura a un beneficiario dell'accesso alla rete locale o alla sottorete locale dell'operatore SPM che consenta l'uso dell'intera capacita' dell'infrastruttura di rete;
 
-d) "accesso condiviso alla rete locale", la fornitura a un beneficiario dell'accesso alla rete locale o alla sottorete locale dell'operatore notificato che autorizzi l'uso della banda non vocale di frequenza dello spettro disponibile sulla coppia elicoidale metallica; la rete locale continua ad essere impiegata dall'operatore notificato per fornire al pubblico il servizio telefonico.
+d) 'accesso condiviso alla rete locale', la fornitura a un beneficiario dell'accesso alla rete locale o alla sottorete locale dell'operatore SPM che consenta l'uso di una parte specifica delle capacita' dell'infrastruttura di rete, come una parte delle frequenze o simili.
 
-A. Condizioni relative all'accesso disaggregato alla rete locale 1. Elementi della rete cui e' offerto l'accesso tra cui, in particolare, i seguenti elementi:
+A. Condizioni relative all'accesso disaggregato alla rete locale 1. Elementi della rete cui e' offerto l'accesso tra cui, in particolare, i seguenti elementi con le appropriate installazioni afferenti:
 
-a) accesso alle reti locali;
+a) accesso disaggregato alle reti locali (totale e condiviso);
 
-b) nel caso di accesso condiviso alla rete locale, accesso alla banda non vocale di frequenza dello spettro di una rete locale.
+b) accesso disaggregato alle sottoreti locali (totale e condiviso), compreso, se del caso, l'accesso agli elementi della rete che non sono attivi ai fini dello sviluppo di reti cablate;
 
-2. Informazioni relative all'ubicazione dei punti di accesso fisici (1), disponibilita' di reti locali in parti specifiche della rete di accesso.
+c) se del caso, accesso ai condotti che consente lo sviluppo di reti di accesso.
 
-3. Condizioni tecniche relative all'accesso alle reti locali e alla loro utilizzazione, ivi incluse le caratteristiche tecniche della coppia elicoidale metallica della rete locale.
+2. Informazioni relative all'ubicazione dei punti di accesso fisici inclusi armadi e quadri di distribuzione, disponibilita' di reti locali sottoreti e connessioni cablate in parti specifiche della rete di accesso e, se del caso, informazioni relative all'ubicazione di condotti e alla disponibilita' nei condotti.
+
+3. Condizioni tecniche relative all'accesso alle reti e alle sottoreti locali e alla loro utilizzazione, ivi incluse le caratteristiche tecniche della coppia elicoidale o della fibra ottica o simili, dei distributori di cavi, condotti e relative installazioni, e, se del caso, le condizioni tecniche relative all'accesso ai condotti.
 
 4. Procedure di ordinazione e di fornitura, limitazioni dell'uso.
 
 B. Servizio di co-ubicazione
 
-1. Informazioni sui siti pertinenti dell'operatore notificato (1).
+1. Informazioni sui siti pertinenti dell'operatore notificato come avente significativo potere di mercato o sull'ubicazione della sua attrezzatura e relativo aggiornamento programmato \[1\].
 
 2. Opzioni di co-ubicazione nei siti di cui al precedente punto 1 (compresa la co-ubicazione fisica e, se del caso, la co-ubicazione a distanza virtuale).
 

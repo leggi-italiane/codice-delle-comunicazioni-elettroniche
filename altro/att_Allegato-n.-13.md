@@ -1,6 +1,6 @@
-## Allegato n. 13 (artt. 87 e 88)
+## Allegato n. 13 (artt. 87 e
 
-Modello A
+88) Modello A
 
 Istanza di autorizzazione
 
@@ -8,9 +8,7 @@ Parte di provvedimento in formato grafico
 
 Modello B
 
-Denuncia di inizio attivita'
-
-(per imoianti con potenza in antenna inferiore a 20 watt):
+segnalazione certificata di inizio attivita'
 
 Parte di provvedimento in formato grafico
 

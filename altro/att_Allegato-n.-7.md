@@ -2,9 +2,9 @@
 
 Interoperabilita' delle apparecchiature di televisione digitale di consumo, ai sensi dell'articolo 74 del Codice.
 
-1. Algoritmo comune di scomposizione e ricezione in chiaro
+1. Algoritmo comune di scomposizione e ricezione in chiaro.
 
-Tutte le apparecchiature dei consumatori destinate alla ricezione dei segnali della televisione digitale, messe in vendita, in locazione o messe a disposizione in altro modo nella Comunita', in grado di ricomporre i segnali di televisione digitale, consentono:
+Tutte le apparecchiature dei consumatori destinate alla ricezione dei segnali della televisione digitale (ad esempio trasmissione terrestre, via cavo o via satellite destinata principalmente alla ricezione fissa come DVB-T, DVB-C o DVB-S), messe in vendita, in locazione o messe a disposizione in altro modo nell'Unione europea, in grado di ricomporre i segnali di televisione digitale, consentono:
 
 \- di ricomporre i segnali conformemente all'algoritmo di scomposizione comune europeo, gestito e riconosciuto da un organismo di normalizzazione europeo (attualmente l'ETSI),
 
