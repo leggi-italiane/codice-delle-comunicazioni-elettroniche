@@ -64,7 +64,7 @@
 - [Art. 49. · Obblighi in materia di accesso e di uso di determinate risorse di rete](art-049.md)
 - [Art. 50. · Obblighi in materia di controllo dei prezzi e di contabilita' dei costi](art-050.md)
 - [Art. 50-bis. · (Separazione funzionale).](art-050-bis.md)
-- [Art. 50-ter. · (Separazione volontaria da parte di un'impresa verticalmente integrata).](art-050-ter.md)
+- [Art. 50-ter. · Separazione volontaria da parte di un'impresa verticalmente integrata).](art-050-ter.md)
 - [Art. 51. · Pubblicazione delle informazioni e relativo accesso](art-051.md)
 - [Art. 52. · Notificazione](art-052.md)
 - [VII](altro/chp_VII.md)
