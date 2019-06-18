@@ -90,4 +90,6 @@ Vista la deliberazione del Consiglio dei Ministri adottata nella riunione del 31
 
 Sulla proposta del Ministro delle comunicazioni e del Ministro per le politiche comunitarie, di concerto con i Ministri degli affari esteri, della giustizia, dell'economia e delle finanze, della difesa, delle attivita' produttive, della salute, delle infrastrutture e dei trasporti, dell'ambiente e della tutela del territorio, per l'innovazione e le tecnologie, e per gli affari regionali;
 
-Emana il seguente decreto legislativo: CODICE DELLE COMUNICAZIONI ELETTRONICHE
+Emana
+
+il seguente decreto legislativo: CODICE DELLE COMUNICAZIONI ELETTRONICHE

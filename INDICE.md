@@ -19,7 +19,7 @@
 - [Art. 12-bis. · (Procedura per la coerente applicazione delle misure correttive).](art-012-bis.md)
 - [Art. 13. · Obiettivi e principi dell'attivita' di regolamentazione](art-013.md)
 - [Art. 13-bis. · (Pianificazione strategica e coordinamento della politica in materia di spettro radio).](art-013-bis.md)
-- [Art. 14. · (Gestione delle radiofrequenze per i servizi di comunicazione elettronica).](art-014.md)
+- [Art. 14. · Gestione delle radiofrequenze per i servizi di comunicazione elettronica).](art-014.md)
 - [Art. 14-bis. · (Riesame delle limitazioni esistenti).](art-014-bis.md)
 - [Art. 14-ter. · (Trasferimento o affitto di diritti individuali d'uso delle radiofrequenze).](art-014-ter.md)
 - [Art. 15. · Numerazione, assegnazione dei nomi a dominio e indirizzamento](art-015.md)

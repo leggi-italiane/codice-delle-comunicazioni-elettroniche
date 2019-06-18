@@ -30,6 +30,8 @@ A. Condizioni delle autorizzazioni generali sono:
 
 12. garantire le comunicazioni, in caso di catastrofi naturali o di emergenze nazionali, tra i servizi di emergenza e le autorita', nonche' le trasmissioni radiotelevisive destinate al pubblico;
 
+12-bis) garantire l'attivazione del servizio IT-alert come definiti ai sensi dell'articolo 1 del Codice;
+
 13. rispettare le norme relative alla limitazione dell'esposizione delle persone ai campi magnetici prodotti dalle reti di comunicazione elettronica, in conformita' alle norme comunitarie;
 
 14. rispettare gli obblighi di accesso diversi da quelli di cui all'articolo 28, comma 2 del Codice applicabili alle imprese che forniscono reti o servizi di comunicazione elettronica, conformemente al Capo III del Titolo II dello stesso Codice;
