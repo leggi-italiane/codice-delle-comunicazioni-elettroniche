@@ -109,7 +109,7 @@
 - [art. 87](art-087.md)
 - [Art. 87-bis. · (Procedure semplificate per determinate tipologie di impianti)](art-087-bis.md)
 - [Art. 87-ter. · (Variazioni non sostanziali degli impianti)](art-087-ter.md)
-- [Art. 87-quater. · (Impianti temporanei di telefonia mobile):](art-087-quater.md)
+- [Art. 87-quater. · (Impianti temporanei di telefonia mobile)](art-087-quater.md)
 - [Art. 88. · Opere civili, scavi ed occupazione di suolo pubblico](art-088.md)
 - [Art. 89. · Coubicazione e condivisione di infrastrutture](art-089.md)
 - [Art. 90. · Pubblica utilita' - Espropriazione](art-090.md)
