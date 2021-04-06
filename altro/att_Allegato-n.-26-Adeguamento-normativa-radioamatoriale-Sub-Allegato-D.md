@@ -1,14 +1,12 @@
 ## Sub Allegato D
 
-(art. 3, comma 1 dell'Allegato n. 26) PROGRAMMA DI ESAME
+(art. 3, comma 1, dell'Allegato n. 26)
+
+PROGRAMMA DI ESAME
 
 PER IL CONSEGUIMENTO DELLA PATENTE DI RADIOAMATORE
 
-PARTE I
-
-QUESTIONI RIGUARDANTI LA TECNICA, IL FUNZIONAMENTO E LA
-
-REGOLAMENTAZIONE
+QUESTIONI RIGUARDANTI LA TECNICA, IL FUNZIONAMENTO E LA REGOLAMENTAZIONE
 
 A. - QUESTIONI DI NATURA TECNICA
 
@@ -58,9 +56,7 @@ A. - QUESTIONI DI NATURA TECNICA
 
 \- Le onde radio come onde elettromagnetiche
 
-\- Velocita' di propagazione e relazione con la frequenza e la
-
-lunghezza d'onda
+\- Velocita' di propagazione e relazione con la frequenza e la lunghezza d'onda
 
 \- Polarizzazione
 
@@ -88,9 +84,7 @@ lunghezza d'onda
 
 \- La rappresentazione grafica in funzione del tempo
 
-\- Componente di tensione continua, componente della frequenza
-
-fondamentale e armoniche
+\- Componente di tensione continua, componente della frequenza fondamentale e armoniche
 
 1.8. - Segnali modulati
 
@@ -112,15 +106,11 @@ fondamentale e armoniche
 
 \- Rapporti di potenza corrispondenti ai seguenti valori in dB: 0 dB, 3 dB, 6 dB, 10 dB e 20 dB (positivi e negativi)
 
-\- Rapporti di potenza ingresso/uscita in dB di amplificatori
-
-collegati in serie e/o attenuatori
+\- Rapporti di potenza ingresso/uscita in dB di amplificatori collegati in serie e/o attenuatori
 
 \- Adattamento (massimo trasferimento di potenza)
 
-\- relazione tra potenza d'ingresso e potenza di uscita e
-
-rendimento
+\- relazione tra potenza d'ingresso e potenza di uscita e rendimento
 
 \- Potenza di cresta della portante modulata
 
@@ -150,9 +140,7 @@ rendimento
 
 \- Sfasamento tra tensione e corrente
 
-\- Caratteristiche dei condensatori fissi e variabili: in aria, a
-
-mica, in plastica, ceramici ed elettrolitici
+\- Caratteristiche dei condensatori fissi e variabili: in aria, a mica, in plastica, ceramici ed elettrolitici
 
 \- Coefficiente di temperatura
 
@@ -224,9 +212,7 @@ mica, in plastica, ceramici ed elettrolitici
 
 3.1.- Combinazione dei componenti
 
-\- Circuiti in serie e in parallelo di resistori, bobine,
-
-condensatori, trasformatori e diodi
+\- Circuiti in serie e in parallelo di resistori, bobine, condensatori, trasformatori e diodi
 
 \- Corrente e tensione nei circuiti
 
@@ -248,9 +234,7 @@ condensatori, trasformatori e diodi
 
 \- Filtro passa banda
 
-\- Filtri passa basso, passa alto, passa banda e arresta banda
-
-composti da elementi passivi
+\- Filtri passa basso, passa alto, passa banda e arresta banda composti da elementi passivi
 
 \- Risposta in frequenza
 
@@ -260,9 +244,7 @@ composti da elementi passivi
 
 3.3.- Alimentazione
 
-\- Circuiti di raddrizzamento a semionda e ad onda intera,
-
-raddrizzatori a ponte
+\- Circuiti di raddrizzamento a semionda e ad onda intera, raddrizzatori a ponte
 
 \- Circuiti di filtraggio
 
@@ -272,7 +254,7 @@ raddrizzatori a ponte
 
 \- Fattore di amplificazione
 
-\- Caratteristica ampiezza/freqwuenza e larghezza di banda
+\- Caratteristica ampiezza/frequenza e larghezza di banda
 
 \- Classi di amplificatori A, A/B, B e C
 
@@ -296,9 +278,7 @@ raddrizzatori a ponte
 
 3.6.- Oscillatori
 
-\- Fattori che influiscono sulla frequenza e le condizioni di
-
-stabilita' necessarie per l'oscillazione
+\- Fattori che influiscono sulla frequenza e le condizioni di stabilita' necessarie per l'oscillazione
 
 \- Oscillatore LC
 
@@ -312,7 +292,7 @@ stabilita' necessarie per l'oscillazione
 
 4.1.- Tipi di ricevitore
 
-\- Ricevitore a supereterodina semplice e doppia
+Ricevitore a supereterodina semplice e doppia
 
 4.2.- Schemi a blocchi
 
@@ -392,7 +372,7 @@ stabilita' necessarie per l'oscillazione
 
 \- Amplificatore di potenza
 
-\- Filtro di uscita (filtro a ??
+\- Filtro di uscita (filtro a ??)
 
 \- Modulatore di frequenza
 
@@ -502,9 +482,7 @@ stabilita' necessarie per l'oscillazione
 
 \- Influenza del sole sulla ionosfera
 
-\- Onda di suolo, onda spaziale, angolo di irradiazione,
-
-riflessioni
+\- Onda di suolo, onda spaziale, angolo di irradiazione, riflessioni
 
 \- Affievolimenti (fading)
 
@@ -532,9 +510,7 @@ Misure di:
 
 \- Influenza della forma d'onda
 
-\- Influenza della resistenza interna degli apparecchi di misura
-
-\- Resistenza
+\- Influenza della resistenza interna degli apparecchi di misura - Resistenza
 
 \- Potenza in continua e in alta frequenza (potenza media e di cresta)
 
@@ -612,153 +588,209 @@ Misure per prevenire ed eliminare i disturbi
 
 B.- REGOLE E PROCEDURE D'ESERCIZIO NAZIONALI ED INTERNAZIONALI
 
-Parte di provvedimento in formato grafico
+1.- ALFABETO FONETICO
+
+A = Alfa
+
+J = Juliet
+
+S = Sierra
+
+B = Bravo
+
+K = Kilo
+
+T = Tango
+
+C = Charlie
+
+L = Lima
+
+U = Uniform
+
+D = Delta
+
+M = Mike
+
+V = Victor
+
+E = Echo
+
+N = November
+
+W = Whiskey
+
+F = Foxtrot
+
+O = Oscar
+
+X = X-Ray
+
+G = Golf
+
+P = Papa
+
+Y = Yankee
+
+H = Hotel
+
+Q = Quebec
+
+Z = Zulu
+
+I = India
+
+R = Romeo
 
 2.-. CODICE Q
 
-Codice
+=====================================================================
 
-Domanda
+Codice| Domanda | Risposta
 
-Risposta
+======+=============================+================================
 
-QRK
+QRK | Qual'e' l'intelligibilita' | L'intelligibilita' dei vostri
 
-Qual'e' l'intelligibilita' del mio segnale?
+|del mio segnale? |segnali e'
 
-L'intelligibilita' dei vostri segnali e'
+\------+-----------------------------+--------------------------------
 
-QRM
+QRM | Siete disturbati? | Sono disturbato
 
-Siete disturbati?
+\------+-----------------------------+--------------------------------
 
-Sono disturbato
+QRN | Siete disturbati da rumori | Sono disturbato da rumori
 
-QRN
+|atmosferici? |atmosferici
 
-Siete disturbati da rumori atmosferici?
+\------+-----------------------------+--------------------------------
 
-Sono disturbato da rumori atmosferici
+QRO | Debbo aumentare la | Aumentate la potenza di
 
-QRO
+|potenza di emissione? |emissione
 
-Debbo aumentare la potenza di emissione?
+\------+-----------------------------+--------------------------------
 
-Aumentate la potenza di emissione
+QRP | Debbo diminuire la | Diminuite la potenza di
 
-QRP
+|potenza di trasmissione? |trasmissione
 
-Debbo diminuire la potenza di trasmissione?
+\------+-----------------------------+--------------------------------
 
-Diminuite la potenza di trasmissione
+QRS | Debbo trasmettere piu' | Trasmettete piu'
 
-QRS
+|lentamente? |lentamente
 
-Debbo trasmettere piu' lentamente?
+\------+-----------------------------+--------------------------------
 
-Trasmettete piu' lentamente
+QRT | Debbo cessare la |
 
-QRT
+|trasmissione? | Cessate la trasmissione
 
-Debbo cessare la trasmissione?
+\------+-----------------------------+--------------------------------
 
-Cessate la trasmissione
+QRZ | Da chi sono chiamato? | Siete chiamato da
 
-QRZ
+\------+-----------------------------+--------------------------------
 
-Da chi sono chiamato?
+QRV | Siete pronto? | Sono pronto
 
-Siete chiamato da
+\------+-----------------------------+--------------------------------
 
-QRV
+QSB | La forza dei miei segnali e'| La forza dei vostri segnali
 
-Siete pronto?
+|variabile? |varia
 
-Sono pronto
+\------+-----------------------------+--------------------------------
 
-QSB
+QSL | Potete darmi accusa di |
 
-La forza dei miei segnali e' variabile?
+|ricezione? | Do accusa di ricezione
 
-La forza dei vostri segnali varia
+\------+-----------------------------+--------------------------------
 
-QSL
+QSO | Potete comunicare | Posso comunicare
 
-Potete darmi accusa di ricezione?
+|direttamente con? |direttamente con
 
-Do accusa di ricezione
+\------+-----------------------------+--------------------------------
 
-QSO
+QSY | Debbo cambiare frequenza | Trasmettete su un'altra
 
-Potete comunicare direttamente con?
+|di trasmissione? |frequenza ... kHz (o MHz)
 
-Posso comunicare direttamente con
+\------+-----------------------------+--------------------------------
 
-QSY
+QRX | Quando mi richiamerete? | Vi richiamero' alle ore ...
 
-Debbo cambiare frequenza di trasmissione?
+\------+-----------------------------+--------------------------------
 
-Trasmettete su un altra frequenza... kHz (o MHz)
+QTH | Quale e' la vostra posizione| La mia posizione e' ... di
 
-QRX
+|in latitudine e longitudine? |latitudine e ... di longitudine
 
-Quando mi richiamerete?
-
-Vi richiamero' alle ore....
+\------+-----------------------------+--------------------------------
 
 3.- ABBREVIAZIONI OPERATIVE UTILIZZATE NEL SERVIZIO DI RADIOAMATORE
 
-AR
+\------+--------------------------------------------------------------
 
-Fine della trasmissione
+AR | Fine della trasmissione
 
-BK
+\------+--------------------------------------------------------------
 
-Segnale utilizzato per interrompere una trasmissione in atto (break)
+BK | Segnale utilizzato per interrompere una trasmissione in
 
-CQ
+|atto (break)
 
-Chiamata a tutte le stazioni
+\------+--------------------------------------------------------------
 
-CW
+CQ | Chiamata a tutte le stazioni
 
-Onda continua - Telegrafia
+\------+--------------------------------------------------------------
 
-K
+CW | Onda continua - Telegrafia
 
-Invito a trasmettere
+\------+--------------------------------------------------------------
 
-MSG
+K | Invito a trasmettere
 
-Messaggio
+\------+--------------------------------------------------------------
 
-PSE
+MSG | Messaggio
 
-Per favore
+\------+--------------------------------------------------------------
 
-RST
+PSE | Per favore
 
-Intelligibilita', forza del segnale, tonalita'
+\------+--------------------------------------------------------------
 
-R
+RST | Intelligibilita', forza del segnale, tonalita'
 
-Ricevuto
+\------+--------------------------------------------------------------
 
-RX
+R | Ricevuto
 
-Ricevitore
+\------+--------------------------------------------------------------
 
-SIG
+RX | Ricevitore
 
-Segnale
+\------+--------------------------------------------------------------
 
-TX
+SIG | Segnale
 
-Trasmettitore
+\------+--------------------------------------------------------------
 
-4.- SEGNALI INTERNAZIONALI DI SOCCORSO, TRAFFICO IN CASO DI
+TX | Trasmettitore
 
-URGENZA E COMUNICAZIONI IN CASO DI CATASTROFI NATURALI
+\------+--------------------------------------------------------------
+
+UR | Vostro
+
+\------+--------------------------------------------------------------
+
+4.- SEGNALI INTERNAZIONALI DI SOCCORSO, TRAFFICO IN CASO DI URGENZA E COMUNICAZIONI IN CASO DI CATASTROFI NATURALI
 
 \- Segnali di soccorso:
 
@@ -766,9 +798,7 @@ URGENZA E COMUNICAZIONI IN CASO DI CATASTROFI NATURALI
 
 \- radiotelefonia "MAYDAY"
 
-\- Risoluzione n. 640 del Regolamento delle Radiocomunicazioni
-
-dell'UIT
+\- Risoluzione n. 640 del Regolamento delle Radiocomunicazioni dell'UIT
 
 \- Utilizzazione internazionale di una stazione di radioamatore in caso di catastrofi naturali
 
@@ -790,43 +820,31 @@ dell'UIT
 
 \- Obiettivi
 
-C.- REGOLAMENTAZIONE NAZIONALE E INTERNAZIONALE DEI SERVIZI DI
-
-RADIOAMATORE E DI RADIOAMATORE VIA SATELLITE
+C.- REGOLAMENTAZIONE NAZIONALE E INTERNAZIONALE DEI SERVIZI DI RADIOAMATORE E DI RADIOAMATORE VIA SATELLITE
 
 1.- REGOLAMENTO DELLE RADIOCOMUNICAZIONI DELL'UIT
 
-\- Definizione del servizio di radioamatore e del servizio di
-
-radioamatore via satellite
+\- Definizione del servizio di radioamatore e del servizio di radioamatore via satellite
 
 \- Definizione della stazione di radioamatore
 
 \- Articolo S25 del Regolamento delle Radiocomunicazioni
 
-\- Bande di frequenze del servizio di radioamatore e relativi
-
-statuti
+\- Bande di frequenze del servizio di radioamatore e relativi statuti
 
 \- Regioni radio dell'UIT
 
 2.- REGOLAMENTAZIONE DELLA CEPT
 
-\- Raccomandazione TR 61 -02
+\- Raccomandazione TR 61-02
 
 \- Raccomandazione TR 61-01
 
-\- Utilizzazione temporanea delle stazioni di radioamatore nei
+\- Utilizzazione temporanea delle stazioni di radioamatore nei Paesi CEPT
 
-Paesi CEPT
+\- Utilizzazione temporanea delle stazioni di radioamatore nei Paesi non membri della CEPT che partecipano al sistema della Raccomandazione T/R 61-01
 
-\- Utilizzazione temporanea delle stazioni di radioamatore nei Paesi non membri della CEPT che partecipano al sistema della
-
-Raccomandazione T/R 61-01
-
-3.- LEGISLAZIONE NAZIONALE, REGOLAMENTAZIONE E CONDIZIONI PER
-
-L'OTTENIMENTO DELLA LICENZA
+3.- LEGISLAZIONE NAZIONALE, REGOLAMENTAZIONE E CONDIZIONI PER L'OTTENIMENTO DELLA LICENZA
 
 \- Legislazione nazionale
 
@@ -839,19 +857,3 @@ L'OTTENIMENTO DELLA LICENZA
 \- obiettivi
 
 \- dati da registrare
-
-PARTE II^
-
-EMISSIONE E RICEZIONE DEI SEGNALI DEL CODICE MORSE
-
-Il candidato deve dimostrare la sua capacita' a trasmettere e a ricevere in codice Morse dei testi in chiaro, dei gruppi di cifre, punteggiature ed altri segni:
-
-\- ad una velocita' di almeno 5 parole al minuto
-
-\- per una durata di almeno 3 minuti
-
-\- con un massimo di quattro errori in ricezione
-
-\- con un massimo di un errore non corretto e quattro errori
-
-corretti in trasmissione utilizzando un manipolatore non automatico
