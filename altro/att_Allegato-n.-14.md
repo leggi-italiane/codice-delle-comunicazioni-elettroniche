@@ -1,17 +1,9 @@
-## Allegato n. 14 (art. 107)
+## Allegato n. 14
 
-Al Ministero delle comunicazioni
+(Articolo 11)
 
-Direzione generale per le concessioni
+Allegato n. 14 (ex allegato 9 Codice 2003)
 
-e le autorizzazioni
-
-Viale America, 201
-
-00144 Roma
-
-DICHIARAZIONE PER L'ATTIVITA' DI INSTALLAZIONE ED ESERCIZIO
-
-DI STAZIONI RADIOELETTRICHE AD USO PRIVATO
+Dichiarazione per l'offerta al pubblico di reti e servizi di comunicazione elettronica di cui all'articolo 11
 
 Parte di provvedimento in formato grafico

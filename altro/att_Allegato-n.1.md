@@ -1,87 +1,101 @@
-Allegato n. 1 (articoli 28, comma 1, e 33, comma 1)
+## Allegato n. 1
 
-Elenco esaustivo delle condizioni che possono corredare le autorizzazioni generali (Parte A), i diritti di uso delle frequenze radio (Parte B) e i diritti di uso delle numerazioni (Parte C) come precisato agli articoli 28, comma 1 e 33, comma 1 del Codice.
+(Articolo 11)
 
-A. Condizioni delle autorizzazioni generali sono:
+ALLEGATO 1 (ex Allegato I eecc, All. 1 Codice 2003)
 
-1. contribuire al finanziamento del servizio universale in conformita' al Capo IV, sezione I, del Titolo II del Codice;
+ELENCO DELLE CONDIZIONI CHE POSSONO CORREDARE LE AUTORIZZAZIONI GENERALI, I DIRITTI D'USO DELLO SPETTRO RADIO E I DIRITTI D'USO DELLE RISORSE DI NUMERAZIONE
 
-2. corrispondere i diritti amministrativi ai sensi dell'articolo 34;
+Il presente allegato riporta l'elenco esaustivo delle condizioni che possono corredare le autorizzazioni generali per le reti e i servizi di comunicazione elettronica, eccetto i servizi di comunicazione interpersonale indipendenti dai numeri (parte A), le reti di comunicazione elettronica (parte B), i servizi di comunicazione elettronica, eccetto i servizi di comunicazione interpersonale indipendenti dai numeri (parte C), i diritti d'uso dello spettro radio (parte D) e i diritti d'uso delle risorse di numerazione (parte E).
 
-3. garantire l'interoperabilita' dei servizi e interconnessione delle reti conformemente al Capo III del Titolo II del Codice;
+A. Condizioni generali che possono corredare l'autorizzazione generale
 
-4. garantire l'accessibilita' dei numeri del piano nazionale di numerazione, dei servizi di comunicazione elettronica dei numeri dello spazio di numerazione telefonica europeo, dei numeri verdi internazionali universali e, se tecnicamente ed economicamente fattibile, dei piani di numerazione di altri Stati membri per l'utente finale nonche' le condizioni conformemente al Capo IV del Titolo II del Codice;
+1. Oneri amministrativi ai sensi dell'articolo 16.
 
-5. rispettare la normativa ambientale e la pianificazione urbana e rurale, obblighi e condizioni relativi alla concessione dell'accesso o dell'uso del suolo pubblico o privato e condizioni relative alla co-ubicazione e alla condivisione degli impianti e dei siti, conformemente al Capo V del Titolo II del Codice e inclusa, ove applicabile, qualsiasi garanzia finanziaria o tecnica necessaria ad assicurare la corretta esecuzione dei lavori di infrastruttura;
+2. Protezione dei dati personali e tutela della vita privata specifiche al settore delle comunicazioni elettroniche conformemente alla direttiva 2002/58/CE.
 
-6. rispettare gli obblighi di trasmissione conformemente al Capo IV, sezione III del Titolo II del Codice;
+3. Informazioni da presentare in osservanza di una procedura di notifica ai sensi dell'articolo 11 e per altri scopi contemplati dall'articolo 21.
 
-7. garantire la protezione dei dati personali e la tutela della vita privata specifiche al settore delle comunicazioni elettroniche conformemente alla normativa nazionale e comunitaria in materia;
+4. Possibilita' per le autorita' nazionali competenti di effettuare legalmente intercettazioni delle comunicazioni in conformita' del decreto legislativo 18 maggio 2016, n. 80 e del Codice in materia dei dati personali.
 
-8. rispettare le norme sulla tutela dei consumatori specifiche del settore delle comunicazioni elettroniche, ivi comprese le condizioni in conformita' al Capo IV del Titolo II del Codice e le condizioni relative all'accessibilita' per gli utenti disabili in conformita' all'articolo 57 del Codice;
+5. Condizioni d'uso per le comunicazioni delle autorita' pubbliche per avvisare il pubblico di minacce imminenti e per attenuare le conseguenze di gravi calamita'.
 
-9. rispettare le restrizioni relative ai contenuti illegali delle trasmissioni, in conformita' decreto legislativo 9 aprile 2003, n. 70, nel mercato interno e restrizioni relative alle trasmissioni di contenuto nocivo ai sensi dell'articolo 2 bis, paragrafo 2, della direttiva 89/552/CEE del Consiglio, del 3 ottobre 1989, relativa al coordinamento di determinate disposizioni legislative, regolamentari e amministrative degli Stati appartenenti all'Unione europea concernenti l'esercizio delle attivita' televisive;
+6. Condizioni d'uso in caso di catastrofi o di emergenze nazionali per garantire le comunicazioni tra i servizi di emergenza e le autorita'.
 
-10. presentare le informazioni in osservanza di una procedura di presentazione della dichiarazione ai sensi dell'articolo 25, comma 4, e per altri scopi contemplati dall'articolo 33 del Codice;
+7. Obblighi di accesso diversi da quelli di cui all'articolo 13, applicabili alle imprese che forniscono reti o servizi di comunicazione elettronica.
 
-11. assicurare le prestazioni ai fini di giustizia, di cui all'articolo 96 del Codice, sin dall'inizio dell'attivita';
+8. Misure volte ad assicurare il rispetto delle norme o specifiche di cui all'articolo 39.
 
-11-bis. garantire le comunicazioni delle autorita' pubbliche per avvisare il pubblico di minacce imminenti e per attenuare le conseguenze di gravi calamita'.
+9. Obblighi di trasparenza per i fornitori di reti di comunicazione elettronica pubbliche che forniscono servizi di comunicazione elettronica accessibili al pubblico al fine di garantire la connessione da punto a punto, conformemente agli obiettivi e dei principi di cui agli articoli 3 e 4, nonche', ove necessario e proporzionato, l'accesso da parte delle autorita' competenti alle informazioni necessarie per verificare l'accuratezza della divulgazione.
 
-12. garantire le comunicazioni, in caso di catastrofi naturali o di emergenze nazionali, tra i servizi di emergenza e le autorita', nonche' le trasmissioni radiotelevisive destinate al pubblico;
+10. Misure volte a garantire, per tutte le tecnologie operative, l'attivazione e la continuita' del servizio CBS come definito ai sensi dell'articolo 2 del presente decreto.
 
-12-bis) garantire l'attivazione del servizio IT-alert come definiti ai sensi dell'articolo 1 del Codice;
+11. Assicurare le prestazioni ai fini di giustizia, di cui all'articolo 57 del presente decreto, sin dall'inizio dell'attivita'.
 
-13. rispettare le norme relative alla limitazione dell'esposizione delle persone ai campi magnetici prodotti dalle reti di comunicazione elettronica, in conformita' alle norme comunitarie;
+B. Condizioni specifiche che possono corredare le autorizzazioni generali per la fornitura di reti di comunicazione elettronica
 
-14. rispettare gli obblighi di accesso diversi da quelli di cui all'articolo 28, comma 2 del Codice applicabili alle imprese che forniscono reti o servizi di comunicazione elettronica, conformemente al Capo III del Titolo II dello stesso Codice;
+1. Interconnessione delle reti conformemente al presente Codice.
 
-15. mantenere l'integrita' delle reti pubbliche di comunicazione, conformemente al Capo III e al Capo IV del Titolo II del Codice, anche mediante le condizioni per prevenire interferenze elettromagnetiche tra reti e/o servizi di comunicazione elettronica ai sensi del decreto legislativo 2 novembre 2007, n. 194, e del decreto legislativo 9 maggio 2001, n. 269 in materia di norme armonizzate sulla compatibilita' elettromagnetica;
+2. Obblighi di trasmissione conformemente al presente Codice.
 
-16. garantire la sicurezza delle reti pubbliche contro l'accesso non autorizzato, conformemente alla normativa nazionale e comunitaria in materia;
+3. Provvedimenti concernenti la protezione della salute pubblica dai campi magnetici prodotti dalle reti di comunicazione elettronica in conformita' del diritto dell'Unione, tenendo nella massima considerazione la raccomandazione 1999/519/CE.
 
-17. rispettare le condizioni per l'uso di frequenze radio, conformemente all'articolo 7, comma 2 del decreto legislativo 9 maggio 2001, n. 269, qualora l'uso non sia soggetto alla concessione di diritti di uso individuali in conformita' dell'articolo 27, commi 1 e 2 del Codice;
+4. Mantenimento dell'integrita' delle reti pubbliche di comunicazione elettronica conformemente al presente Codice, anche mediante le condizioni per prevenire interferenze elettromagnetiche tra reti o servizi di comunicazione elettronica ai sensi del Decreto legislativo 22 giugno 2016 n. 128.
 
-18. rispettare le misure volte ad assicurare il rispetto delle norme e/o specifiche di cui all'articolo 20 del Codice.
+5. Sicurezza delle reti pubbliche contro l'accesso non autorizzato conformemente alla direttiva 2002/58/CE.
 
-18-bis. obblighi di trasparenza per i fornitori di reti di comunicazioni pubbliche che forniscono al pubblico servizi di comunicazione elettronica al fine di garantire la connessione punto a punto, conformemente agli obiettivi ed ai principi di cui all'articolo 13 del Codice, la divulgazione delle eventuali condizioni che limitano l'accesso ai servizi e alle applicazioni o il loro utilizzo qualora tali condizioni siano previste in conformita' con il diritto dell'Unione europea nonche', ove necessario e proporzionato, l'accesso da parte delle autorita' di regolamentazione alle informazioni necessarie per verificare l'accuratezza della divulgazione.
+6. Condizioni per l'uso dello spettro radio conformemente all'articolo 7, paragrafo 2, della direttiva 2014/53/UE, qualora l'uso non sia soggetto alla concessione di diritti d'uso individuali in conformita' dell'articolo 59 comma 1, e dell'articolo 61 del presente decreto.
 
-B. Condizioni della concessione di diritti di uso delle frequenze radio sono:
+C. Condizioni specifiche che possono corredare le autorizzazioni generali per la fornitura di servizi di comunicazione elettronica, tranne i servizi di comunicazione interpersonali indipendenti dai numeri
 
-1. obbligo di fornire un servizio o di utilizzare un tipo di tecnologia per il quale sono stati concessi i diritti d'uso della frequenza, compresi, se del caso, i requisiti di copertura e di qualita'.
+1. Interoperabilita' dei servizi conformemente al presente decreto.
 
-2. uso effettivo ed efficiente dei numeri in conformita' al Capo II del Titolo I del Codice;
+2. Accessibilita' da parte degli utenti finali dei numeri del piano nazionale di numerazione, degli UIFN e, se tecnicamente ed economicamente fattibile, dei piani di numerazione di altri Stati membri, comprese le condizioni di cui al presente decreto.
 
-3. condizioni tecniche e operative per evitare interferenze dannose e per limitare l'esposizione del pubblico ai campi elettromagnetici, qualora siano diverse da quelle previste dall'autorizzazione generale;
+3. Norme sulla tutela dei consumatori specifiche del settore delle comunicazioni elettroniche.
 
-4. durata massima, in conformita' all'articolo 27 del Codice, fatte salve eventuali modifiche del piano nazionale di ripartizione delle frequenze;
+4. Restrizioni relative alle trasmissioni di contenuti illegali, in conformita' del Decreto legislativo 9 aprile 2003 n.70, e restrizioni relative alle trasmissioni di contenuti nocivi ai sensi del Decreto legislativo 15 marzo 2010, n.44.
 
-5. trasferimento dei diritti su iniziativa del titolare e relative condizioni in conformita' al Capo II del Titolo I del Codice;
+D. Condizioni che possono corredare la concessione di diritti d'uso dello spettro radio
 
-6. contributi per l'uso in conformita' all'articolo 35 del Codice;
+1. Obbligo di fornire un servizio o di utilizzare un tipo di tecnologia entro i limiti di cui all'articolo 58, compresi, se del caso, i requisiti di copertura e di qualita' del servizio.
 
-7. ogni impegno che l'impresa cui sono stati attribuiti i diritti di uso abbia assunto nell'ambito di una procedura di gara o di selezione comparativa;
+2. Uso effettivo ed efficiente dello spettro radio a norma del presente decreto.
 
-8. obblighi derivanti dagli accordi internazionali relativi all'uso delle frequenze.
+3. Condizioni tecniche e operative necessarie per evitare interferenze dannose e per la protezione della salute pubblica dai campi elettromagnetici, tenendo nella massima considerazione la raccomandazione 1999/519/CE, qualora siano diverse da quelle previste dall'autorizzazione generale.
 
-8-bis. obblighi specifici di un uso sperimentale delle radiofrequenze.
+4. Durata massima in conformita' dell'articolo 62, fatte salve eventuali modifiche del Piano di ripartizione delle frequenze nazionali.
 
-C. Condizioni della concessione di diritti di uso dei numeri sono:
+5. Trasferimento o affitto dei diritti su iniziativa del titolare dei diritti e relative condizioni in conformita' del presente decreto.
 
-1. la designazione del servizio per il quale e' utilizzato il numero, ivi compresa qualsiasi condizione connessa alla fornitura di tale servizio, per evitare dubbi, principi tariffari e prezzi massimi che si possono applicare alla serie di numeri specifici al fine di garantire la tutela del consumatore conformemente all'articolo 13 del Codice.
+6. Contributi per l'uso in conformita' dell'articolo 42.
 
-2. l'uso effettivo ed efficiente dei numeri in conformita' al Capo II del Titolo I del Codice;
+7. Ogni impegno che l'impresa cui sono stati attribuiti i diritti d'uso abbia assunto nel quadro della procedura di autorizzazione o di rinnovo dell'autorizzazione prima della concessione dell'autorizzazione o, se del caso, dell'invito a presentare domanda per i diritti d'uso o se del caso, nell'ambito di una procedura di gara o di selezione comparativa;
 
-3. il rispetto delle norme in materia di portabilita' del numero in conformita' al Capo IV del Titolo II del Codice;
+8. Obblighi di aggregare o di condividere lo spettro radio o di consentire l'accesso allo spettro radio ad altri utenti in regioni specifiche o a livello nazionale.
 
-4. obbligo di fornire le informazioni degli elenchi pubblici dei contraenti ai fini degli articoli 55 e 75 del Codice;
+9. Obblighi derivanti dagli accordi internazionali relativi all'uso delle bande di spettro radio.
 
-5. durata massima, in conformita' all'articolo 27 del Codice, fatti salvi gli eventuali cambi del Piano nazionale di numerazione;
+10. Obblighi specifici di un uso sperimentale delle bande di spettro radio.
 
-6. trasferimento dei diritti su iniziativa del titolare e relative condizioni in conformita' al Capo II del Titolo I del Codice;
+E. Condizioni che possono corredare la concessione di diritti d'uso delle risorse di numerazione
 
-7. contributi per l'uso in conformita' all'articolo 35 del Codice;
+1. Designazione del servizio per il quale e' utilizzato il numero, ivi compresa qualsiasi condizione connessa alla fornitura di tale servizio e, per evitare dubbi, principi tariffari e prezzi massimi che si possono applicare alla serie di numeri specifici al fine di garantire la tutela del consumatore conformemente all'articolo 4 comma 1 lettera d).
 
-8. ogni impegno che l'impresa cui sono stati attribuiti i diritti di uso abbia assunto nell'ambito di una procedura di gara o di selezione comparativa;
+2. Uso effettivo ed efficiente delle risorse di numerazione in conformita' del presente codice.
 
-9. obblighi derivanti dagli accordi internazionali relativi all'uso dei numeri.
+3. Requisiti in materia di portabilita' del numero in conformita' del presente codice.
+
+4. Obbligo di rendere disponibili le informazioni relative agli utenti per la fornitura di elenchi e di servizi di consultazione accessibili per gli scopi di cui all'articolo 98-vicies quinquies.
+
+5. Durata massima in conformita' dell'articolo 98-septies, fatte salve eventuali modifiche nei piani di numerazione nazionale dei servizi di comunicazione elettronica.
+
+6. Trasferimento dei diritti su iniziativa del titolare dei diritti e relative condizioni in conformita' del presente codice, compresa l'eventuale condizione che il diritto d'uso di un numero sia vincolante per tutte le imprese a cui sono trasferiti i diritti.
+
+7. Contributi per i diritti di uso in conformita' dell'articolo 98-octies.
+
+8. Ogni impegno che l'impresa cui sono stati concessi i diritti d'uso abbia assunto nell'ambito di una procedura di gara o di selezione comparativa.
+
+9. Obblighi derivanti dagli accordi internazionali relativi all'uso dei numeri.
+
+10. Obblighi relativi all'uso extraterritoriale dei numeri nell'Unione per assicurare la conformita' alle norme sulla tutela dei consumatori e ad altre norme sui numeri degli Stati membri diverse da quelle sul prefisso internazionale.

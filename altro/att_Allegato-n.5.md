@@ -1,29 +1,29 @@
-## Allegato n. 5 (articolo 71)
+## Allegato n. 5
 
-Informazioni da pubblicare a norma dell'articolo 71 del Codice
+(Articolo 94)
 
-L'Autorita' garantisce la pubblicazione delle informazioni elencate nel presente allegato, conformemente all'articolo 71 del Codice. Spetta all'Autorita' decidere quali informazioni debbano essere pubblicate dalle imprese fornitrici di reti di comunicazione pubbliche o di servizi telefonici accessibili al pubblico e quali debbano invece essere pubblicate dalla stessa Autorita' in modo tale da assicurare che i consumatori possano compiere scelte informate.
+ALLEGATO 5 (ex allegato V eecc)
 
-1. Nome e indirizzo dell'impresa o delle imprese.
+INSIEME MINIMO DI SERVIZI CHE IL SERVIZIO DI ACCESSO ADEGUATO A INTERNET A BANDA LARGA E' IN GRADO DI SUPPORTARE AI SENSI DELL'ARTICOLO 94 comma 3
 
-Nome e indirizzo della sede centrale delle imprese fornitrici di reti di comunicazione pubbliche o di servizi telefonici accessibili al pubblico.
+1) e-mail;
 
-2. Servizi offerti.
+2) motori di ricerca che consentano la ricerca e il reperimento di ogni tipo di informazioni;
 
-2.1. Portata dei servizi offerti.
+3) strumenti basilari online di istruzione e formazione;
 
-2.2. Tariffe generali.
+4) stampa o notizie online;
 
-Le tariffe coprono accesso, costi di utenza, manutenzione e informazioni sugli sconti e sulle formule tariffarie speciali o destinate a categorie di utenti specifiche ed eventuali costi supplementari, nonche' sui costi relativi alle apparecchiature terminali.
+5) ordini o acquisti online di beni o servizi;
 
-2.3. Disposizioni in materia di indennizzo o rimborso comprendenti la descrizione dettagliata delle varie formule di indennizzo o rimborso.
+6) ricerca di lavoro e strumenti per la ricerca di lavoro;
 
-2.4. Servizi di manutenzione offerti.
+7) reti professionali;
 
-2.5. Condizioni contrattuali generali.
+8) servizi bancari online;
 
-Comprendono, se del caso, disposizioni in merito alla durata minima del contratto, alla cessazione del contratto e alle procedure e costi diretti legati alla portabilita' dei numeri e di altri identificatori, se pertinenti.
+9) utilizzo dei servizi dell'amministrazione digitale;
 
-3. Dispositivi di risoluzione delle controversie, compresi quelli elaborati dalle imprese medesime.
+10) media sociali e messaggeria istantanea;
 
-4. Informazioni in merito ai diritti inerenti al servizio universale, ivi comprese le prestazioni e i servizi di cui all'allegato n. 4.
+11) chiamate e videochiamate (qualita' standard).

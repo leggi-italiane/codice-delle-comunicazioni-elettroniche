@@ -1,3 +1,3 @@
-## Art. 87-ter. · (Variazioni non sostanziali degli impianti)
+## Art. 87-ter.
 
-1. Al fine di accelerare la realizzazione degli investimenti per il completamento delle reti di comunicazione elettronica, nel caso di modifiche delle caratteristiche degli impianti gia' provvisti di titolo abilitativo , ivi incluse le modifiche relative al profilo radioelettrico, che comportino aumenti delle altezze non superiori a 1 metro e aumenti della superficie di sagoma non superiori a 1,5 metri quadrati, e' sufficiente un'autocertificazione descrittiva della variazione dimensionale e del rispetto dei limiti, dei valori e degli obiettivi di cui all'articolo 87, da inviare contestualmente all'attuazione dell'intervento ai medesimi organismi che hanno rilasciato i titoli. I medesimi organismi di cui al primo periodo si pronunciano entro trenta giorni dal ricevimento dell'autocertificazione.
+ARTICOLO NON PIU' PREVISTO DAL D.LGS. 8 NOVEMBRE 2021, N. 207

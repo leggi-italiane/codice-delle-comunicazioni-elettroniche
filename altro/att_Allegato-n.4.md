@@ -1,67 +1,39 @@
-## Allegato n. 4 (articoli 60 e 79)
+## Allegato n. 4
 
-Descrizione delle prestazioni e dei servizi citati all'articolo 60 (controllo delle spese), all'articolo 79 (fornitura di prestazioni supplementari) e all'articolo 80 (agevolare il cambiamento di fornitore) del Codice
+(Articolo 87)
 
-Parte A: Prestazioni e servizi citati all'articolo 60 del Codice:
+ALLEGATO 4 (ex allegato IV eecc)
 
-a) Fatturazione dettagliata
+CRITERI PER LA VALUTAZIONE DELLE OFFERTE DI COINVESTIMENTO
 
-Fatte salve le disposizioni della legge 31 dicembre 1996, n. 676 e del decreto legislativo 30 giugno 2003, n. 196, nonche' le altre disposizioni nazionali e comunitarie in materia di tutela dei dati personali e della vita privata, l'Autorita' fissa il livello minimo di dettaglio delle fatture che le imprese designate, quali definite all'articolo 58 del Codice devono presentare gratuitamente ai contraenti per consentire a questi:
+Nel valutare l'offerta di coinvestimento a norma dell'articolo 87 comma 1, l'autorita' nazionale di regolamentazione verifica che siano stati rispettati almeno i seguenti criteri. Le autorita' nazionali di regolamentazione possono prendere in esame criteri aggiuntivi nella misura in cui sono necessari a garantire l'accessibilita' dei potenziali investitori al coinvestimento, alla luce delle specifiche condizioni locali e della struttura del mercato:
 
-i) di verificare e controllare le spese generate dall'uso della rete di comunicazione pubblica in postazione fissa o dei corrispondenti servizi telefonici accessibili al pubblico e
+a) l'offerta di coinvestimento e' aperta a ogni impresa su base non discriminatoria per la durata di vita della rete costruita nel quadro dell'offerta di coinvestimento. L'impresa designata come detentrice di un significativo potere di mercato puo' includere nell'offerta condizioni ragionevoli per quanto riguarda la capacita' finanziaria delle imprese tali per cui, ad esempio, i potenziali coinvestitori sono tenuti a dimostrare la capacita' di effettuare pagamenti scaglionati sulla base dei quali sara' programmata l'installazione, l'accettazione di un piano strategico sulla base del quale saranno elaborati i piani di installazione a medio termine, e cosi' via;
 
-ii) di sorvegliare in modo adeguato il proprio uso della rete e dei servizi e le spese che ne derivano, in modo da esercitare con ragionevole livello di controllo sulle proprie fatture.
+b) l'offerta di coinvestimento e' trasparente:
 
-Ove opportuno, i contraenti possono ottenere, a tariffe ragionevoli o gratuitamente, un maggior livello di dettaglio delle fatture.
+\- l'offerta e' disponibile e facilmente reperibile sul sito web dell'impresa designata come detentrice di un significativo potere di mercato;
 
-Le chiamate che sono gratuite per il contraente, comprese le chiamate ai numeri di emergenza, non sono indicate nella fattura dettagliata del contraente.
+\- tutte le condizioni, dettagliate e complete, sono rese disponibili senza indebito ritardo a tutti i potenziali offerenti che abbiano manifestato interesse, compresa la forma giuridica dell'accordo di coinvestimento e, se del caso, gli accordi preliminari sulla
 
-b) Sbarramento selettivo delle chiamate in uscita o di MMS o SMS premium o, ove cio' sia tecnicamente fattibile, altri tipi di applicazioni analoghe (servizio gratuito)
+governance del veicolo di coinvestimento; e
 
-Prestazione gratuita alla quale il contraente, previa richiesta al fornitore del servizio telefonico, puo' impedire che vengano effettuate chiamate verso determinati numeri o tipi di numeri oppure l'invio di MMS o SMS premium o altri tipi di applicazioni analoghe verso queste destinazioni..
+\- il processo, al pari della tabella di marcia, per l'elaborazione e lo sviluppo del progetto di coinvestimento e' fissato in anticipo e chiaramente spiegato per iscritto a tutti i potenziali coinvestitori;
 
-c) Sistemi di pagamento anticipato;
+tutte le principali tappe devono essere chiaramente comunicate a tutte le imprese senza discriminazioni;
 
-L'Autorita' puo' obbligare le imprese designate a proporre ai consumatori modalita' di pagamento anticipato per l'accesso alla rete di comunicazione pubblica e per l'uso dei servizi telefonici accessibili al pubblico.
+c) l'offerta di coinvestimento include condizioni per i potenziali coinvestitori che favoriscono una concorrenza sostenibile a lungo termine, in particolare:
 
-d) Pagamento rateale del contributo di allacciamento;
+\- a tutte le imprese sono offerte condizioni di partecipazione all'accordo di coinvestimento eque, ragionevoli e non discriminatorie, in funzione del momento dell'adesione, tra l'altro in termini di corrispettivo finanziario richiesto per l'acquisizione di diritti specifici, in termini di protezione che detti diritti assicurano ai coinvestitori, sia nella fase di costruzione che nella fase operativa, ad esempio mediante la concessione di diritti irrevocabili d'uso (indefeasible rights of use - IRU) per il periodo di vita atteso della rete realizzata in coinvestimento, e in termini di condizioni per l'adesione all'accordo di coinvestimento e per l'eventuale risoluzione. In questo contesto, condizioni non discriminatorie non implicano che a tutti i potenziali coinvestitori siano offerte esattamente le stesse condizioni, comprese le condizioni finanziarie, ma che tutte le modifiche delle condizioni offerte siano giustificate sulla base degli stessi criteri obiettivi, trasparenti, non discriminatori e prevedibili, ad esempio il numero di linee di utente finale per le quali e' stato espresso un impegno;
 
-L'Autorita' puo' imporre alle imprese designate l'obbligo di autorizzare i consumatori a scaglionare nel tempo il pagamento del contributo di allacciamento alla rete di comunicazione pubblica.
+\- l'offerta deve permettere una certa flessibilita' in termini di valore e tempistica dell'impegno sottoscritto da ciascun coinvestitore, ad esempio in forma di percentuale concordata e potenzialmente crescente del totale delle linee di utente finale in una determinata area, in rapporto alla quale i coinvestitori hanno la possibilita' di impegnarsi in modo graduale ed e' fissata a un livello unitario che consenta ai coinvestitori piu' piccoli dotati di risorse limitate di prendere parte al coinvestimento da una soglia ragionevolmente minima e di aumentare gradualmente la loro partecipazione rassicurando allo stesso tempo livelli adeguati di impegno iniziale; il corrispettivo finanziario che ogni coinvestitore deve fornire deve essere determinato in modo da rispecchiare il fatto che i primi investitori accettano rischi maggiori e impegnano i loro capitali prima degli altri;
 
-e) Mancato pagamento delle fatture
+\- un premio crescente nel tempo e' considerato giustificato per impegni assunti in fasi successive e per i nuovi coinvestitori che aderiscono all'accordo di coinvestimento dopo l'avvio del progetto, in modo da riflettere la diminuzione dei rischi e contrastare qualsiasi incentivo a non impegnare i capitali nelle prime fasi;
 
-L'Autorita' autorizza l'applicazione di misure specifiche per la riscossione delle fatture non pagate emesse dalle imprese per l'utilizzo della rete telefonica pubblica in postazione fissa. Tali misure sono rese pubbliche e ispirate ai principi di proporzionalita' e non discriminazione. Esse garantiscono che il contraente sia informato con debito preavviso dell'interruzione del servizio o della cessazione del collegamento conseguente al mancato pagamento. Salvi i casi di frode, di ripetuti ritardi di pagamento o di ripetuti mancati pagamenti e per quanto tecnicamente fattibile, tali misure garantiscono che sia interrotto solo il servizio interessato. La cessazione del collegamento per mancato pagamento delle fatture avviene solo dopo averne debitamente avvertito il contraente.
+\- l'accordo di coinvestimento deve consentire la cessione dei diritti acquisiti ad altri coinvestitori o a terzi intenzionati ad aderire all'accordo di coinvestimento, subordinatamente all'obbligo a carico del cessionario di adempiere tutti gli obblighi originariamente a carico del cedente ai sensi dell'accordo di coinvestimento;
 
-Prima della totale cessazione del collegamento l'Autorita' puo' autorizzare un periodo di servizio ridotto durante il quale possono essere effettuate solo le chiamate che non comportano un addebito per il contraente (ad esempio chiamate al "112").
+\- i coinvestitori si concedono reciprocamente, a condizioni e termini equi e ragionevoli, i diritti di accesso all'infrastruttura realizzata in coinvestimento ai fini della prestazione di servizi a valle, anche agli utenti finali, secondo condizioni trasparenti, che devono essere indicate in maniera trasparente nell'offerta di coinvestimento e nel successivo accordo, in particolare se i coinvestitori sono responsabili individualmente e separatamente dell'installazione di parti specifiche della rete. Se viene creato, il veicolo di coinvestimento fornisce l'accesso, diretto o indiretto, alla rete a tutti i coinvestitori a condizioni di equivalenza e secondo condizioni e termini equi e ragionevoli, comprese condizioni finanziarie che riflettano il diverso livello di rischio accettato dai singoli coinvestitori.
 
-e-bis) Consigli tariffari;
+d) l'offerta di coinvestimento assicura un investimento duraturo in grado di soddisfare esigenze future mediante l'installazione di nuovi elementi di rete che contribuiscano in misura significativa alla
 
-La procedura in base alla quale i contraenti possono chiedere all'impresa di fornire informazioni su tariffe alternative piu' economiche, se disponibili;
-
-e-ter) Controllo dei costi;
-
-La procedura in base alla quale le imprese offrono strategie diverse, se ritenute idonee dall'Autorita', per tenere sotto controllo i costi dei servizi telefonici accessibili al pubblico, tra cui sistemi gratuiti di segnalazione ai consumatori di consumi anomali o eccessivi.
-
-Parte B: Prestazioni citate all'articolo 79 del Codice:
-
-a) Composizione mediante tastiera o DTMF (segnalazione bitonale a piu' frequenze);
-
-La rete di comunicazione pubblica consente l'uso di apparecchi a tonalita' DTMF (raccomandazione ETSI ETR 207) per la segnalazione da punto a punto in tutta la rete.
-
-b) Identificazione della linea chiamante
-
-Prima di instaurare la comunicazione la parte chiamata puo' visualizzare il numero della parte chiamante.
-
-La fornitura di tale opzione avviene conformemente alla normativa nazionale e comunitaria in materia di tutela dei dati personali e della vita privata.
-
-Nella misura in cui sia tecnicamente fattibile, gli operatori forniscono dati e segnali per facilitare l'offerta delle prestazioni di identificazione della linea chiamante e di composizione mediante tastiera attraverso i confini degli Stati membri.
-
-Parte B-bis: Attuazione delle disposizioni relative alla portabilita' del numero di cui all'articolo 80.
-
-La prescrizione in base alla quale tutti i contraenti con numeri telefonici appartenenti al piano di numerazione nazionale dei servizi di comunicazione elettronica che ne facciano richiesta devono poter conservare il proprio o i propri numeri indipendentemente dall'impresa fornitrice del servizio si applica.
-
-a) nel caso di numeri geografici, in un luogo specifico; e.
-
-b) nel caso di numeri non geografici, in qualsiasi luogo.
-
-La presente parte non si applica alla portabilita' del numero tra reti che forniscono servizi in postazione fissa e reti mobili.
+realizzazione di reti ad altissima capacita'.

@@ -1,1 +1,1 @@
-## Sezione IV Categorie delle stazioni radioelettriche di nave
+## Parte IV Titolo III Reti e servizi di comunicazione elettronica ad uso privato Capo I DISPOSIZIONI GENERALI

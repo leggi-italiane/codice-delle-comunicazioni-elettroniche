@@ -1,63 +1,33 @@
-## Allegato n. 3 (articolo 46)
+## Allegato n. 3
 
-Elenco minimo di voci da includere nell'offerta di riferimento relativa all'accesso all'ingrosso all'infrastruttura di rete, compreso l'accesso condiviso o pienamente disaggregato alla rete locale in postazione fissa che deve essere pubblicato dagli operatori notificati che detengano un significativo potere di mercato, ai sensi dell'articolo 46 del Codice.
+(Articolo 86)
 
-Ai fini del presente allegato si applicano le seguenti definizioni:
+ALLEGATO 3 (ex allegato III eecc)
 
-a) 'sottorete locale', una rete locale parziale che collega il punto terminale della rete ad un punto di concentrazione o a un determinato punto di accesso intermedio della rete di comunicazione elettronica pubblica fissa;
+CRITERI DI DETERMINAZIONE DELLE TARIFFE ALL'INGROSSO DI TERMINAZIONE DELLE CHIAMATE VOCALI
 
-b) "accesso disaggregato alla rete locale", sia l'accesso completamente disaggregato alla rete locale, sia l'accesso condiviso alla rete locale; esso non implica cambiamenti della proprieta' della rete locale;
+Principi, criteri e parametri di determinazione delle tariffe all'ingrosso di terminazione delle chiamate vocali sui mercati della telefonia fissa e mobile, di cui all'articolo 86 comma 1:
 
-c) 'accesso completamente disaggregato alla rete locale', la fornitura a un beneficiario dell'accesso alla rete locale o alla sottorete locale dell'operatore SPM che consenta l'uso dell'intera capacita' dell'infrastruttura di rete;
+a) le tariffe si basano sul recupero dei costi sostenuti da un operatore efficiente; la valutazione dei costi efficienti si basa sui valori correnti dei costi; la metodologia dei costi per calcolare i costi efficienti utilizza un approccio di modellazione dal basso verso l'alto basato sui costi a lungo termine incrementali di traffico della fornitura a terzi del servizio all'ingrosso di terminazione delle chiamate vocali;
 
-d) 'accesso condiviso alla rete locale', la fornitura a un beneficiario dell'accesso alla rete locale o alla sottorete locale dell'operatore SPM che consenta l'uso di una parte specifica delle capacita' dell'infrastruttura di rete, come una parte delle frequenze o simili.
+b) i pertinenti costi incrementali del servizio all'ingrosso di terminazione delle chiamate vocali sono determinati dalla differenza tra i costi totali a lungo termine dell'operatore per la fornitura dell'intera gamma di servizi e i costi totali a lungo termine dello stesso operatore senza la fornitura a terzi del servizio all'ingrosso di terminazione delle chiamate vocali;
 
-A. Condizioni relative all'accesso disaggregato alla rete locale 1. Elementi della rete cui e' offerto l'accesso tra cui, in particolare, i seguenti elementi con le appropriate installazioni afferenti:
+c) tra i costi relativi al traffico, sono assegnati al pertinente incremento della terminazione delle chiamate vocali solo quelli che sarebbero evitati in assenza della prestazione del servizio all'ingrosso di terminazione delle chiamate vocali;
 
-a) accesso disaggregato alle reti locali (totale e condiviso);
+d) i costi relativi alla capacita' aggiuntiva di rete sono inclusi solo nella misura in cui sono dovuti alla necessita' di aumentare la capacita' ai fini del trasporto del traffico all'ingrosso aggiuntivo di terminazione delle chiamate vocali;
 
-b) accesso disaggregato alle sottoreti locali (totale e condiviso), compreso, se del caso, l'accesso agli elementi della rete che non sono attivi ai fini dello sviluppo di reti cablate;
+e) i diritti d'uso per lo spettro radio sono esclusi dall'incremento della terminazione delle chiamate vocali mobili;
 
-c) se del caso, accesso ai condotti che consente lo sviluppo di reti di accesso.
+f) sono inclusi solo i costi commerciali all'ingrosso direttamente connessi alla fornitura a terzi del servizio all'ingrosso di terminazione delle chiamate vocali;
 
-2. Informazioni relative all'ubicazione dei punti di accesso fisici inclusi armadi e quadri di distribuzione, disponibilita' di reti locali sottoreti e connessioni cablate in parti specifiche della rete di accesso e, se del caso, informazioni relative all'ubicazione di condotti e alla disponibilita' nei condotti.
+g) si considera che tutti gli operatori della rete fissa forniscano servizi di terminazione delle chiamate vocali agli stessi costi unitari di un operatore efficiente, a prescindere dalle loro dimensioni;
 
-3. Condizioni tecniche relative all'accesso alle reti e alle sottoreti locali e alla loro utilizzazione, ivi incluse le caratteristiche tecniche della coppia elicoidale o della fibra ottica o simili, dei distributori di cavi, condotti e relative installazioni, e, se del caso, le condizioni tecniche relative all'accesso ai condotti.
+h) per gli operatori della rete mobile, la scala minima di efficienza e' fissata a una quota di mercato non inferiore al 20 %;
 
-4. Procedure di ordinazione e di fornitura, limitazioni dell'uso.
+i) il metodo pertinente per l'ammortamento delle attivita' e'
 
-B. Servizio di co-ubicazione
+l'ammortamento economico; e
 
-1. Informazioni sui siti pertinenti dell'operatore notificato come avente significativo potere di mercato o sull'ubicazione della sua attrezzatura e relativo aggiornamento programmato \[1\].
+l) la scelta della tecnologica per le reti modellate e' orientata al futuro, basata su una rete centrale IP e tiene conto delle varie tecnologie che saranno verosimilmente utilizzate nel periodo di validita' della tariffa massima. Per quanto riguarda le reti fisse, si ritiene che le chiamate siano esclusivamente a commutazione di
 
-2. Opzioni di co-ubicazione nei siti di cui al precedente punto 1 (compresa la co-ubicazione fisica e, se del caso, la co-ubicazione a distanza virtuale).
-
-3. Caratteristica delle apparecchiature: limitazioni eventuali delle apparecchiature che possono essere co-ubicate.
-
-4. Aspetti relativi alla sicurezza: misure messe in atto da parte degli operatori notificati per garantire la sicurezza dei loro siti.
-
-5. Condizioni di accesso per il personale di operatori concorrenti.
-
-6. Norme di sicurezza.
-
-7. Norme per l'assegnazione dello spazio in caso di spazio di co-ubicazione limitato.
-
-8. Condizioni alle quali i beneficiari possano ispezionare i siti in cui e' disponibile una co-ubicazione fisica, o quelli in cui la co-ubicazione e' stata rifiutata per mancanza di capienza.
-
-C. Sistemi d'informazione
-
-Condizioni di accesso ai sistemi di supporto operativi dell'operatore notificato, sistemi informativi o banche dati per l'ordinazione preventiva, la fornitura, l'ordinazione, le richieste di riparazione e manutenzione e la fatturazione.
-
-D. Condizioni di offerta
-
-1. Tempi necessari a soddisfare le richieste di fornitura di servizi e risorse; condizioni relative al livello del servizio, riparazione delle avarie, procedure di ripristino del livello normale del servizio e parametri relativi alla qualita' del servizio.
-
-2. Clausole contrattuali standard, compresi, se del caso, indennizzi in caso di mancato rispetto dei tempi.
-
-3. Prezzi o modalita' di tariffazione di ciascun elemento, funzione e risorse sopra elencati.
-
-\---------
-
-NOTA
-
-(1) E' possibile rendere disponibili queste informazioni soltanto alle parti interessate, per evitare pericoli per la pubblica sicurezza.
+pacchetto.

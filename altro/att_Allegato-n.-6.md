@@ -1,95 +1,81 @@
 ## Allegato n. 6
 
-(articoli 61 e 72)
+(Articolo 98, 98- duodetricies e 98-octies decies)
 
-Parametri, definizioni e metodi di misura previsti agli articoli
+ALLEGATO 6 (ex allegato VI eecc - All. 4 Codice 2003)
 
-61 e 72 del Codice per quanto riguarda i tempi di fornitura e la qualita' del servizio
+DESCRIZIONE DELLE PRESTAZIONI E DEI SERVIZI CITATI ALL'ARTICOLO 98 ALL'ARTICOLO 98- DUODETRICIES E ALL'ARTICOLO 98-OCTIES DECIES
 
-Per le imprese che forniscono accesso a una rete di comunicazione pubblica
+Parte A
 
-\+=========================+=====================+==================+
+Prestazioni e servizi citati agli articoli 98 e 98-duodetricies
 
-| PARAMETRO | DEFINIZIONE | METODO DI MISURA |
+Se applicata sulla base dell'articolo 98, la parte A si applica ai consumatori e ad altre categorie di utenti finali qualora il Ministero, sentita l'Autorita', abbia aumentato i beneficiari dell'articolo 98 comma 2. Se applicata sulla base dell'articolo 98-duodetricies, la parte A si applica alle categorie di utenti finali stabilite dal Ministero sentita l'Autorita', a eccezione delle lettere c), d), e g) della presente parte, che si applicano ai soli consumatori.
 
-| (Nota 1) | | |
+a)Fatturazione dettagliata
 
-\+=========================+=====================+==================+
+Fatti salvi gli obblighi previsti dalla normativa relativa alla tutela dei dati personali e della vita privata, l'Autorita' puo' fissare il livello minimo di dettaglio delle fatture che i fornitori devono offrire gratuitamente agli utenti finali per consentire a questi:
 
-|Tempo di fornitura del | ETSI EG 202 057 | ETSI EG 202 057 |
+1) di verificare e controllare le spese generate dall'uso dei servizi di accesso a internet o di comunicazione vocale, o dei servizi di comunicazione interpersonale basati sul numero ai fini dell'articolo 98-duodetricies;
 
-|collegamento iniziale | | |
+2) di sorvegliare in modo adeguato il proprio uso della rete e dei servizi e le spese che ne derivano, in modo da esercitare un ragionevole livello di controllo sulle proprie fatture.
 
-\+-------------------------+---------------------+------------------+
+Ove opportuno, gli utenti finali possono ottenere, a tariffe ragionevoli o gratuitamente, un maggior livello di dettaglio delle fatture.
 
-|Tasso di guasti per | ETSI EG 202 057 | ETSI EG 202 057 |
+Tali fatture dettagliate includono un riferimento esplicito all'identita' del fornitore e alla durata dei servizi a tariffazione maggiorata, a meno che l'utente finale abbia richiesto che tali informazioni non siano menzionate. Non e' necessario che le chiamate gratuite per l'utente finale, comprese le chiamate ai numeri di emergenza, siano indicate nella fattura dettagliata dell'utente finale. L'Autorita' puo' imporre agli operatori di fornire gratuitamente l'identificazione della linea chiamante.
 
-|linea d'accesso | | |
+b) Sbarramento selettivo delle chiamate in uscita o di MMS o SMS premium o, ove cio' sia tecnicamente fattibile, altri tipi di applicazioni analoghe (servizio gratuito)
 
-\+-------------------------+---------------------+------------------+
+Prestazione gratuita grazie alla quale l'utente finale, previa richiesta ai fornitori di servizi di comunicazione vocale o servizi di comunicazione interpersonale basati sul numero ai fini dell'articolo 98-duodetricies, puo' impedire che vengano effettuate chiamate in uscita di tipo definito o verso determinati tipi di numeri oppure l'invio di MMS o SMS premium o altri tipi di applicazioni analoghe verso queste destinazioni.
 
-|Tempo di riparazione | ETSI EG 202 057 | ETSI EG 202 057 |
+c)Sistemi di pagamento anticipato
 
-|dei guasti | | |
+L'Autorita' puo' imporre ai fornitori di proporre ai consumatori modalita' di pagamento anticipato per l'accesso alla rete pubblica di comunicazione elettronica e per l'uso dei servizi di comunicazione vocale, o dei servizi di accesso a internet, o dei servizi di comunicazione interpersonale basati sul numero ai fini all'articolo 98-duodetricies.
 
-\+=========================+=====================+==================+
+d)Pagamento rateale del contributo di allacciamento
 
-Per le imprese che forniscono accesso a un servizio telefonico accessibile al pubblico
+L'Autorita' puo' imporre ai fornitori l'obbligo di autorizzare i consumatori a scaglionare nel tempo il pagamento del contributo di allacciamento alla rete pubblica di comunicazione elettronica.
 
-\+=========================+=====================+==================+
+e)Mancato pagamento delle fatture
 
-| PARAMETRO | DEFINIZIONE | METODO DI MISURA |
+Per la riscossione delle fatture non pagate emesse dai fornitori, l'Autorita' autorizza l'applicazione di misure specifiche che siano rese pubbliche e ispirate ai principi di proporzionalita' e non discriminazione. Tali misure garantiscono che l'utente finale sia informato con debito preavviso dell'interruzione del servizio o della cessazione del collegamento conseguente al mancato pagamento. Salvi i casi di frode, di ripetuti ritardi di pagamento o di ripetuti mancati pagamenti e per quanto tecnicamente fattibile, tali misure garantiscono che sia interrotto solo il servizio interessato. La cessazione del collegamento per mancato pagamento delle fatture avviene solo dopo averne debitamente avvertito l'utente finale. Prima della totale cessazione del collegamento l'Autorita' puo' autorizzare un periodo di servizio ridotto durante il quale sono permessi esclusivamente chiamate che non comportano un addebito per l'utente finale (ad esempio chiamate al numero «112») e un livello minimo di servizio di accesso ai servizi internet, definito dagli Stati membri alla luce delle condizioni nazionali.
 
-| | | |
+f)Consigli tariffari
 
-\+=========================+=====================+==================+
+La procedura in base alla quale gli utenti finali possono chiedere al fornitore di offrire informazioni su tariffe alternative piu' economiche, se disponibili.
 
-|Tempo di stabilimento di | ETSI EG 202 057 | ETSI EG 202 057 |
+g)Controllo dei costi
 
-|una connessione (Nota 2) | | |
+La procedura in base alla quale i fornitori offrono strategie diverse, se ritenute idonee dall'Autorita' per tenere sotto controllo i costi dei servizi di comunicazione vocale o di accesso a internet, o dei servizi di comunicazione interpersonale basati sul numero ai fini dell'articolo 98-duodetricies, tra cui sistemi gratuiti di segnalazione ai consumatori di consumi anomali o eccessivi.
 
-\+-------------------------+---------------------+------------------+
+h)Procedura volta a disattivare la fatturazione di terzi
 
-|Tempi di risposta dei | ETSI EG 202 057 | ETSI EG 202 057 |
+La procedura in base alla quale gli utenti finali inibiscono la facolta' di fatturazione dei fornitori di servizi terzi che usano le fatture di fornitori di servizi di accesso a internet o di servizi di comunicazione interpersonale accessibili al pubblico per addebitare i loro prodotti o servizi.
 
-|servizi di consultazione | | |
+Parte B
 
-|degli elenchi telefonici | | |
+Prestazioni di cui all'articolo 98-duodetricies
 
-\+-------------------------+---------------------+------------------+
+a)Identificazione della linea chiamante
 
-|Percentuale di apparecchi| | |
+Prima di instaurare la comunicazione la parte chiamata puo' visualizzare il numero della parte chiamante.
 
-|telefonici a gettone, a | ETSI EG 202 057 | ETSI EG 202 057 |
+Questa opzione e' fornita nel rispetto della normativa relativa alla tutela dei dati personali e della vita privata e in particolare della direttiva 2002/58/CE.
 
-|moneta o a scheda nei | | |
+Nella misura in cui sia tecnicamente fattibile, gli operatori forniscono dati e segnali per facilitare l'offerta delle prestazioni di identificazione della linea chiamante e di composizione mediante tastiera attraverso i confini degli Stati membri.
 
-|posti telefonici pubblici| | |
+b)Inoltro di posta elettronica o accesso ai messaggi di posta elettronica dopo la risoluzione del contratto con un fornitore di servizio di accesso a internet
 
-|a pagamento in servizio | | |
+Questa procedura consente, su richiesta e gratuitamente, agli utenti finali che risolvono il contratto con un fornitore di servizio di accesso a internet di accedere ai messaggi di posta elettronica ricevuti all'indirizzo o agli indirizzi di posta elettronica basati sul nome commerciale o sul marchio dell'ex fornitore, durante il periodo considerato necessario e proporzionato dall'Autorita', o trasferire i messaggi di posta elettronica inviati a tale o tali indirizzi durante il suddetto periodo a un nuovo indirizzo di posta elettronica specificato dagli utenti finali.
 
-\+-------------------------+---------------------+------------------+
+Parte C
 
-|Reclami relativi | ETSI EG 202 057 | ETSI EG 202 057 |
+Attuazione delle disposizioni relative alla portabilita' del numero di cui all'articolo 98-octies decies
 
-|all'esattezza | | |
+La prescrizione in base alla quale tutti gli utenti finali con numeri telefonici appartenenti al piano di numerazione nazionale che ne facciano richiesta devono poter conservare i propri numeri indipendentemente dall'impresa fornitrice del servizio si applica:
 
-|delle fatture | | |
+a)nel caso di numeri geografici, in un luogo specifico; e
 
-\+-------------------------+---------------------+------------------+
+b)nel caso di numeri non geografici, in qualsiasi luogo.
 
-|Percentuale di chiamate | ETSI EG 202 057 | ETSI EG 202 057 |
-
-|non riuscite (Nota 2) | | |
-
-\+=========================+=====================+==================+
-
-Nota 1
-
-I parametri devono permettere di analizzare le prestazioni a livello regionale - vale a dire ad un livello non inferiore al livello 2 della NUTS (Nomenclatura delle Unita' Territoriali Statistiche) istituita da Eurostat.
-
-Nota 2
-
-Gli Stati membri possono decidere di non esigere l'aggiornamento delle informazioni riguardanti le prestazioni relative a questi due parametri se e' dimostrato che le prestazioni in questi due settori sono soddisfacenti.
-
-La versione del documento ETSI EG 202 0571 e' la 1.3.1 (luglio 2008).
+La presente parte non si applica alla portabilita' del numero tra reti che forniscono servizi in postazione fissa e reti mobili.

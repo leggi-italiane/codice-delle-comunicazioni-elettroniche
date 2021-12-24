@@ -1,9 +1,3 @@
-## Art. 73-bis. · (Garanzia di accesso e di scelta equivalenti per gli utenti finali disabili).
+## Art. 73-bis.
 
-1. L'Autorita', ove opportuno, puo' specificare le prescrizioni che le imprese che forniscono servizi di comunicazione elettronica accessibili al pubblico devono rispettare affinche' gli utenti finali disabili:
-
-a) possano avere un accesso ai servizi di comunicazione elettronica equivalente a quello della maggior parte degli utenti finali; e;
-
-b) beneficiare della gamma di imprese e servizi a disposizione della maggior parte degli utenti finali.
-
-2. Per essere in grado di adottare ed attuare norme specifiche per gli utenti finali disabili, vengono predisposte apparecchiature terminali che offrono i servizi e le funzionalita' necessarie.
+ARTICOLO NON PIU' PREVISTO DAL D.LGS. 8 NOVEMBRE 2021, N. 207

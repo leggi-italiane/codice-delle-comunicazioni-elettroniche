@@ -1,25 +1,31 @@
-## Allegato n. 13 (artt. 87 e
+## Allegato n. 13
 
-88) Modello A
+(Articolo 12)
 
-Istanza di autorizzazione
+Allegato n. 13 (ex allegato 12 Codice 2003)
 
-Parte di provvedimento in formato grafico
+Dichiarazione per la sperimentazione di servizi o di reti di comunicazione elettronica ai sensi dell'articolo 12
 
-Modello B
+La dichiarazione deve precisare:
 
-segnalazione certificata di inizio attivita'
+1. Le informazioni riguardanti l'impresa richiedente:
 
-Parte di provvedimento in formato grafico
+a) denominazione, identita' giuridica e sede legale;
 
-Modello C
+b) capitale sociale deliberato, sottoscritto e versato;
 
-Istanza di autorizzazione per opere civili, scavi e occupazione di suolo pubblico in aree urbane;
+c) composizione dell'azionariato.
 
-Parte di provvedimento in formato grafico
+2. L'oggetto:
 
-Modello D
+a) descrizione della sperimentazione, con l'indicazione della estensione o meno ai servizi di emergenza, nonche' degli obiettivi della sperimentazione;
 
-Istanza di autorizzazione per opere civili, scavi e occupazione di suolo pubblico in aree extraurbane
+b) zona di copertura geografica e di ampiezza dell'utenza campione prevista che, in ogni caso, non puo' eccedere le tremila unita';
 
-Parte di provvedimento in formato grafico
+c) schema di contratto stipulato con gli utenti coinvolti nella sperimentazione per regolare le reciproche obbligazioni;
+
+d) descrizione delle fasi di attuazione ed indicazione dei tempi di attuazione a partire da una determinata data di inizio;
+
+e) frequenze radio e numerazioni necessarie per l'espletamento della sperimentazione.
+
+3. L'impegno ad osservare gli obblighi previsti all'articolo 13, pertinenti al servizio oggetto della sperimentazione.
