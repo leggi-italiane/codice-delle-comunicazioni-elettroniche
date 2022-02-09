@@ -1,1 +1,1 @@
-## Sezione 2 Diritti e obblighi derivanti dall'autorizzazione generale
+## SEZIONE II Diritti e obblighi derivanti dall'autorizzazione generale

@@ -1,1 +1,1 @@
-## CAPO III Accesso allo spettro radio Sezione I Autorizzazioni
+## CAPO III Accesso allo spettro radio SEZIONE I Autorizzazioni
