@@ -12,6 +12,6 @@ Art. 98-vicies semel
 
 Ai componenti della commissione non spetta alcun compenso e rimborso spese.
 
-3. Ai fini dell'attuazione delle iniziative individuate ai sensi del presente articolo il Ministero d'intesa con il Ministero dell'interno che a tale fine si avvale della commissione consultiva di cui al comma 2, esercita le relative attribuzioni nei confronti degli operatori di comunicazioni elettroniche.
+3. Ai fini dell'attuazione delle iniziative individuate ai sensi del presente articolo , il Ministero d'intesa con il Ministero dell'interno che a tale fine si avvale della commissione consultiva di cui al comma 2, esercita le relative attribuzioni nei confronti degli operatori di comunicazioni elettroniche.
 
 4. Il dispiegamento del servizio di cui al comma1 si completa sull'intero territorio nazionale entro il termine di due anni dall'entrata in vigore del presente decreto.

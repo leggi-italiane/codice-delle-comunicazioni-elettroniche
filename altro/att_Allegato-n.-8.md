@@ -70,7 +70,7 @@ II. Oltre agli obblighi di cui alla parte A e al punto I, i fornitori di servizi
 
 1) restrizioni all'accesso ai servizi di emergenza o alle informazioni sulla localizzazione del chiamante a causa di impossibilita' tecnica, purche' il servizio consenta agli utenti finali di effettuare chiamate verso un numero nell'ambito di un piano di numerazione nazionale o internazionale;
 
-2) il diritto dell'utente finale di decidere se far inserire i propri dati personali in un elenco e le tipologie di dati di cui trattasi in conformita' dell'articolo 12 della direttiva 2002/58/CE.
+2) il diritto dell'utente finale di decidere se far inserire i propri dati personali in un elenco e le tipologie di dati di cui trattasi in conformita' dell'articolo 129 del codice in materia di protezione dei dati personali, di cui al decreto legislativo 30 giugno 2003, n. 196.
 
 III. Oltre agli obblighi di cui alla parte A e al punto I, i fornitori di servizi di accesso a internet forniscono anche le informazioni richieste a norma dell'articolo 4, paragrafo 1, del
 

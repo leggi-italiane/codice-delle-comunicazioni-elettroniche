@@ -12,7 +12,7 @@ L'interruzione del servizio durante la procedura di passaggio non puo' superare 
 
 2. L'Autorita' e il Ministero nell'ambito delle rispettive competenze, provvedono affinche' tutti gli utenti finali con numeri appartenenti al piano di numerazione nazionale abbiano il diritto di conservare i propri numeri, su richiesta, indipendentemente dall'impresa fornitrice del servizio, a norma dell'allegato 6, parte C.
 
-3. Qualora un utente finale risolva un contratto l'Autorita' e il Ministero nell'ambito delle rispettive competenze, provvedono affinche' possa mantenere il diritto di trasferire un numero dal piano di numerazione nazionale verso un altro fornitore per almeno un mese dalla data della risoluzione, a meno che non rinunci a tale diritto.
+3. Qualora un utente finale risolva un contratto , l'Autorita' e il Ministero , nell'ambito delle rispettive competenze, provvedono affinche' possa mantenere il diritto di trasferire un numero dal piano di numerazione nazionale verso un altro fornitore per almeno un mese dalla data della risoluzione, a meno che non rinunci a tale diritto.
 
 4. L'Autorita' provvede affinche' la tariffazione tra fornitori in relazione alla portabilita' del numero, qualora prevista, sia orientata ai costi e non siano applicati oneri diretti agli utenti finali.
 

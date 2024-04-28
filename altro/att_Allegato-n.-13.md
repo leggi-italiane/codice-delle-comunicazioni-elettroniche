@@ -2,7 +2,7 @@
 
 (Articolo 12)
 
-Allegato n. 13 (ex allegato 12 Codice 2003)
+Allegato n. 13 ...
 
 Dichiarazione per la sperimentazione di servizi o di reti di comunicazione elettronica ai sensi dell'articolo 12
 

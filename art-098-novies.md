@@ -4,7 +4,7 @@
 
 (ex art. 96 eecc; art. 77-bis cod. 2003)
 
-1. I Ministeri competenti per materia promuovono i numeri specifici nell'arco di numerazione che inizia con il codice '116' identificati nella decisione 2007/116/CE della Commissione europea, del 15 febbraio 2007, che riserva l'arco di numerazione nazionale che inizia con il 116 a numeri armonizzati destinati a servizi armonizzati a valenza sociale e resi disponibili dall'Autorita'. Essi incoraggiano la prestazione dei servizi per cui tali numeri sono riservati. In particolare, i Ministeri competenti per materia provvedono affinche' gli utenti finali abbiano accesso gratuitamente a un servizio che operi uno sportello telefonico accessibile al numero «116000» per denunciare casi di minori scomparsi.
+1. I Ministeri competenti per materia promuovono i numeri specifici nell'arco di numerazione che inizia con il codice '116' identificati nella decisione 2007/116/CE della Commissione europea, del 15 febbraio 2007, che riserva l'arco di numerazione nazionale che inizia con il 116 a numeri armonizzati destinati a servizi armonizzati a valenza sociale e resi disponibili dall'Autorita'. Essi incoraggiano la prestazione dei servizi per cui tali numeri sono riservati. In particolare, i Ministeri competenti per materia , provvedono affinche' gli utenti finali abbiano accesso gratuitamente a un servizio che operi uno sportello telefonico accessibile al numero «116000» per denunciare casi di minori scomparsi.
 
 2. I Ministeri competenti per materia provvedono affinche' gli utenti finali con disabilita' possano avere un accesso ai servizi forniti nell'arco della numerazione che inizia con il codice '116'.
 

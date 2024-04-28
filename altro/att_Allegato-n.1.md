@@ -8,11 +8,11 @@ ELENCO DELLE CONDIZIONI CHE POSSONO CORREDARE LE AUTORIZZAZIONI GENERALI, I DIRI
 
 Il presente allegato riporta l'elenco esaustivo delle condizioni che possono corredare le autorizzazioni generali per le reti e i servizi di comunicazione elettronica, eccetto i servizi di comunicazione interpersonale indipendenti dai numeri (parte A), le reti di comunicazione elettronica (parte B), i servizi di comunicazione elettronica, eccetto i servizi di comunicazione interpersonale indipendenti dai numeri (parte C), i diritti d'uso dello spettro radio (parte D) e i diritti d'uso delle risorse di numerazione (parte E).
 
-A. Condizioni generali che possono corredare l'autorizzazione generale
+A. Condizioni generali che devono corredare l'autorizzazione generale
 
 1. Oneri amministrativi ai sensi dell'articolo 16.
 
-2. Protezione dei dati personali e tutela della vita privata specifiche al settore delle comunicazioni elettroniche conformemente alla direttiva 2002/58/CE.
+2. Protezione dei dati personali e tutela della vita privata specifiche al settore delle comunicazioni elettroniche conformemente al codice in materia di protezione dei dati personali, di cui al decreto legislativo 30 giugno 2003, n. 196,.
 
 3. Informazioni da presentare in osservanza di una procedura di notifica ai sensi dell'articolo 11 e per altri scopi contemplati dall'articolo 21.
 
@@ -32,6 +32,16 @@ A. Condizioni generali che possono corredare l'autorizzazione generale
 
 11. Assicurare le prestazioni ai fini di giustizia, di cui all'articolo 57 del presente decreto, sin dall'inizio dell'attivita'.
 
+11-bis. Assenza di interferenze dannose alle altre utilizzazioni previste dal Piano nazionale di ripartizione delle frequenze nelle bande per i servizi di cui all'articolo 68, senza alcun diritto a protezione dalle medesime utilizzazioni in particolare secondo quanto previsto dalle raccomandazioni CEPT ERC/REC 70/03.
+
+11-ter. Il rispetto delle disposizioni vigenti in materia di pubblica sicurezza e tempestiva collaborazione con l'Autorita' giudiziaria.
+
+11-quater. Il rispetto delle eventuali disposizioni emanate dall'Autorita' in materia di accesso, condivisione degli apparati e delle strutture, garanzie in materia di tutela della effettiva concorrenza.
+
+11-quinquies. Il rispetto di ogni ragionevole misura tecnica di mitigazione, come previsto dalle rilevanti raccomandazioni e decisioni dell'ECC.
+
+11-sexies. L'adozione, per i servizi di cui all'articolo 68, di opportuni codici di abilitazione e identificazione per identificare univocamente l'abbonato e verificarne l'abilitazione all'accesso alla rete tramite access point.
+
 B. Condizioni specifiche che possono corredare le autorizzazioni generali per la fornitura di reti di comunicazione elettronica
 
 1. Interconnessione delle reti conformemente al presente Codice.
@@ -40,9 +50,9 @@ B. Condizioni specifiche che possono corredare le autorizzazioni generali per la
 
 3. Provvedimenti concernenti la protezione della salute pubblica dai campi magnetici prodotti dalle reti di comunicazione elettronica in conformita' del diritto dell'Unione, tenendo nella massima considerazione la raccomandazione 1999/519/CE.
 
-4. Mantenimento dell'integrita' delle reti pubbliche di comunicazione elettronica conformemente al presente Codice, anche mediante le condizioni per prevenire interferenze elettromagnetiche tra reti o servizi di comunicazione elettronica ai sensi del Decreto legislativo 22 giugno 2016 n. 128.
+4. Mantenimento dell'integrita' delle reti pubbliche di comunicazione elettronica conformemente al presente Codice, anche mediante le condizioni per prevenire interferenze elettromagnetiche tra reti o servizi di comunicazione elettronica ai sensi del decreto legislativo 6 novembre 2007, n. 194.
 
-5. Sicurezza delle reti pubbliche contro l'accesso non autorizzato conformemente alla direttiva 2002/58/CE.
+5. Sicurezza delle reti pubbliche contro l'accesso non autorizzato conformemente al codice in materia di protezione dei dati personali, di cui al decreto legislativo 30 giugno 2003, n. 196.
 
 6. Condizioni per l'uso dello spettro radio conformemente all'articolo 7, paragrafo 2, della direttiva 2014/53/UE, qualora l'uso non sia soggetto alla concessione di diritti d'uso individuali in conformita' dell'articolo 59 comma 1, e dell'articolo 61 del presente decreto.
 
@@ -98,4 +108,4 @@ E. Condizioni che possono corredare la concessione di diritti d'uso delle risors
 
 9. Obblighi derivanti dagli accordi internazionali relativi all'uso dei numeri.
 
-10. Obblighi relativi all'uso extraterritoriale dei numeri nell'Unione per assicurare la conformita' alle norme sulla tutela dei consumatori e ad altre norme sui numeri degli Stati membri diverse da quelle sul prefisso internazionale.
+10. Obblighi relativi all'uso extraterritoriale dei numeri nell'Unione per assicurare la conformita' alle norme sulla tutela dei consumatori e ad altre norme sui numeri degli Stati membri ....

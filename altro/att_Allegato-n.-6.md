@@ -60,7 +60,7 @@ a)Identificazione della linea chiamante
 
 Prima di instaurare la comunicazione la parte chiamata puo' visualizzare il numero della parte chiamante.
 
-Questa opzione e' fornita nel rispetto della normativa relativa alla tutela dei dati personali e della vita privata e in particolare della direttiva 2002/58/CE.
+Questa opzione e' fornita nel rispetto della normativa relativa alla tutela dei dati personali e della vita privata e in particolare della al codice in materia di protezione dei dati personali, di cui al decreto legislativo 30 giugno 2003, n. 196,.
 
 Nella misura in cui sia tecnicamente fattibile, gli operatori forniscono dati e segnali per facilitare l'offerta delle prestazioni di identificazione della linea chiamante e di composizione mediante tastiera attraverso i confini degli Stati membri.
 
