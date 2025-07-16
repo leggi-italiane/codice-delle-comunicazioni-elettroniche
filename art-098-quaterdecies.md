@@ -22,11 +22,11 @@ e) la misura in cui i prodotti e i servizi sono progettati per gli utenti finali
 
 f) con riguardo ai servizi di accesso a internet, una sintesi delle informazioni richieste a norma dell'articolo 4, paragrafo 1, lettere d) ed e), del regolamento (UE) 2015/2120.
 
-4. I fornitori soggetti agli obblighi di cui al comma 1 forniscono, mediante il modello sintetico di cui al Regolamento di esecuzione (UE) 2019/2243 della Commissione, del 17 dicembre 2019, la sintesi contrattuale gratuitamente ai consumatori, prima della stipula del contratto, anche nel caso di contratti a distanza.
-
-Qualora sia impossibile in quel momento, per ragioni tecniche oggettive, fornire la sintesi contrattuale, essa e' fornita in seguito senza indebito ritardo; il contratto diventa effettivo quando il consumatore ha confermato il proprio accordo in seguito alla ricezione della sintesi contrattuale.
+4. I fornitori soggetti agli obblighi di cui al comma 1 forniscono, mediante il modello sintetico di cui al Regolamento di esecuzione (UE) 2019/2243 della Commissione, del 17 dicembre 2019, la sintesi contrattuale gratuitamente ai consumatori, prima della stipula del contratto, anche nel caso di contratti a distanza. Qualora sia impossibile in quel momento, per ragioni tecniche oggettive, fornire la sintesi contrattuale, essa e' fornita in seguito senza indebito ritardo; il contratto diventa effettivo quando il consumatore ha confermato il proprio accordo in seguito alla ricezione della sintesi contrattuale.
 
 5. Le informazioni di cui ai commi 1 e 4 diventano parte integrante del contratto e non sono modificate prima della scadenza del termine di cui all'articolo 98-septies decies comma 1, se non con l'accordo esplicito delle parti contrattuali.
+
+5-bis. I contratti degli utenti stipulati con i fornitori di servizi di comunicazione offerti mediante reti di comunicazione elettronica richiamano espressamente le disposizioni dell'articolo 2048 del codice civile in materia di responsabilita' dei genitori per i danni cagionati dai figli minori in conseguenza di atti illeciti posti in essere attraverso l'uso della rete.
 
 6. Qualora i servizi di accesso a internet o di comunicazione interpersonale accessibili al pubblico siano fatturati sulla base del consumo in termini di tempo o volume, i fornitori offrono ai consumatori il mezzo per monitorare e controllare l'uso di ciascun servizio. Tale mezzo comprende l'accesso a informazioni tempestive sul livello di consumo dei servizi incluso nel piano tariffario. In particolare, i fornitori inviano ai consumatori una notifica prima che siano raggiunti eventuali limiti di consumo stabiliti con proprio provvedimento dall'Autorita', inclusi nel loro piano tariffario nonche' quando sia stato pienamente consumato un servizio incluso nel piano tariffario.
 
