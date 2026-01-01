@@ -25,7 +25,7 @@
 - [Art. 14-ter.](art-014-ter.md)
 - [SEZIONE II Diritti e obblighi derivanti dall'autorizzazione generale](altro/chp_IV.md)
 - [Art. 15.](art-015.md)
-- [Art. 16.](art-016.md)
+- [Art. 16. · (Diritti amministrativi)](art-016.md)
 - [Art. 16-bis.](art-016-bis.md)
 - [Art. 16-ter.](art-016-ter.md)
 - [Art. 17.](art-017.md)
