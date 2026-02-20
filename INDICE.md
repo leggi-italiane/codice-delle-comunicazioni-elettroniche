@@ -79,7 +79,7 @@
 - [Art. 54.](art-054.md)
 - [Art. 54-bis. · (Infrastrutture di comunicazione elettronica ad alta velocita')](art-054-bis.md)
 - [Art. 55.](art-055.md)
-- [Art. 56. · (Impianti e condutture di energia elettrica, tubazioni metalliche sotterrate - interferenze).](art-056.md)
+- [Art. 56. · (Impianti e condutture di energia elettrica, tubazioni metalliche sotterrate - interferenze)](art-056.md)
 - [Art. 57.](art-057.md)
 - [CAPO III Accesso allo spettro radio SEZIONE I Autorizzazioni](altro/chp_XIV.md)
 - [Art. 58.](art-058.md)
